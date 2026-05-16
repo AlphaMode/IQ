@@ -521,7 +521,7 @@ public class IQConfigScreen extends Screen {
             lastGroup = group;
         }
 
-        ctx.drawTextWithShadow(client.textRenderer, Text.literal("§8SUPPORTER VERSION v1.0.3"),
+        ctx.drawTextWithShadow(client.textRenderer, Text.literal("§8MODRINTH VERSION v1.0.2"),
                 gx + 10, gy + gh - client.textRenderer.fontHeight - 8, 0x22FFFFFF);
     }
 
